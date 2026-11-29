@@ -1,0 +1,6 @@
+for (int num : nums) {
+            result.push_back(num == 0 ? 0 : count[num - 1]);
+        }
+
+i need too many hints to crack above logic.... yeahhh it was easy type  question... but very very hard for meee
+and yeahhh that's it for todayyyyyyyyyyyyyyyy my brain already starteddddddddddddd to......?????
