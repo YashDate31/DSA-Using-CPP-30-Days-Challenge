@@ -1,0 +1,6 @@
+Problem: 53. Maximum Subarray (Medium)
+https://leetcode.com/problems/maximum-subarray/
+
+Started with brute force nested loops in mind, then realized Kadane's algorithm solves it in a single O(n) pass.
+Key trick: at each index, either extend the previous subarray (currentSum + nums[i]) or start fresh from nums[i].
+Initializing currentSum and maxSum with nums[0] also handles arrays where all elements are negative.
