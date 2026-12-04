@@ -1,0 +1,9 @@
+Problem: 48. Rotate Image (Medium)
+https://leetcode.com/problems/rotate-image/
+
+At first tried rotating layer by layer with 4-way index swaps, which got confusing fast.
+Much cleaner two-step trick in-place:
+1. Transpose the matrix (swap matrix[i][j] with matrix[j][i] for j > i).
+2. Reverse every row using reverse() (just like Day 3!).
+
+Time: O(n^2), Extra Space: O(1).
